@@ -1,0 +1,278 @@
+[
+    {
+        "build": "main",
+        "viewport": "1440x900",
+        "steps": {
+            "home": {
+                "status": 200,
+                "serverRenderedPlanets": 8,
+                "hydrated": true,
+                "layout": {
+                    "scrollWidth": 1440,
+                    "innerWidth": 1440,
+                    "height": 10682,
+                    "headings": 28,
+                    "sections": 8,
+                    "svgs": 42,
+                    "brokenImages": 0
+                }
+            },
+            "heroCta": {
+                "justifyContent": "center",
+                "box": [160, 573, 1120, 46],
+                "firstChildLeft": 553
+            },
+            "heroAnimating": true,
+            "capabilities": {
+                "cards": ["wireguard", "names", "store", "doctor", "agents", "activity"],
+                "firstCardTop": 151,
+                "opacity": "1",
+                "clippedCards": 0,
+                "emptyCards": 0,
+                "animating": true
+            },
+            "themeLight": "light rgb(246, 245, 241) light",
+            "themeDark": "dark rgb(5, 5, 6) dark",
+            "navigation": {
+                "story": "#story top 64",
+                "build": "#build top 64",
+                "install": "#install top 174"
+            },
+            "copyPrompt": {
+                "label": false,
+                "clipboardStart": "Go to http://127.0.0.1:PORT."
+            },
+            "layoutAfter": {
+                "scrollWidth": 1440,
+                "innerWidth": 1440,
+                "height": 10682,
+                "headings": 28,
+                "sections": 8,
+                "svgs": 42,
+                "brokenImages": 0
+            },
+            "docs": {
+                "status": 200,
+                "title": "Synthetic quickstart",
+                "overflow": false,
+                "oldLink": "301 -> /docs/quickstart"
+            },
+            "getStarted": {
+                "status": 200,
+                "type": "text/markdown; charset=utf-8",
+                "bytes": 3100,
+                "firstLine": "# Get started with Orbit"
+            }
+        },
+        "problems": [],
+        "chromium": "159.0.8154.6",
+        "responses": 25
+    },
+    {
+        "build": "updated",
+        "viewport": "1440x900",
+        "steps": {
+            "home": {
+                "status": 200,
+                "serverRenderedPlanets": 8,
+                "hydrated": true,
+                "layout": {
+                    "scrollWidth": 1440,
+                    "innerWidth": 1440,
+                    "height": 10682,
+                    "headings": 28,
+                    "sections": 8,
+                    "svgs": 42,
+                    "brokenImages": 0
+                }
+            },
+            "heroCta": {
+                "justifyContent": "center",
+                "box": [160, 574, 1120, 46],
+                "firstChildLeft": 553
+            },
+            "heroAnimating": true,
+            "capabilities": {
+                "cards": ["wireguard", "names", "store", "doctor", "agents", "activity"],
+                "firstCardTop": 151,
+                "opacity": "1",
+                "clippedCards": 0,
+                "emptyCards": 0,
+                "animating": true
+            },
+            "themeLight": "light rgb(246, 245, 241) light",
+            "themeDark": "dark rgb(5, 5, 6) dark",
+            "navigation": {
+                "story": "#story top 64",
+                "build": "#build top 64",
+                "install": "#install top 174"
+            },
+            "copyPrompt": {
+                "label": false,
+                "clipboardStart": "Go to http://127.0.0.1:PORT."
+            },
+            "layoutAfter": {
+                "scrollWidth": 1440,
+                "innerWidth": 1440,
+                "height": 10682,
+                "headings": 28,
+                "sections": 8,
+                "svgs": 42,
+                "brokenImages": 0
+            },
+            "docs": {
+                "status": 200,
+                "title": "Synthetic quickstart",
+                "overflow": false,
+                "oldLink": "301 -> /docs/quickstart"
+            },
+            "getStarted": {
+                "status": 200,
+                "type": "text/markdown; charset=utf-8",
+                "bytes": 3100,
+                "firstLine": "# Get started with Orbit"
+            }
+        },
+        "problems": [],
+        "chromium": "159.0.8154.6",
+        "responses": 25
+    },
+    {
+        "build": "main",
+        "viewport": "390x844",
+        "steps": {
+            "home": {
+                "status": 200,
+                "serverRenderedPlanets": 8,
+                "hydrated": true,
+                "layout": {
+                    "scrollWidth": 390,
+                    "innerWidth": 390,
+                    "height": 12458,
+                    "headings": 28,
+                    "sections": 8,
+                    "svgs": 42,
+                    "brokenImages": 0
+                }
+            },
+            "heroCta": {
+                "justifyContent": "flow-start",
+                "box": [20, 475, 350, 46],
+                "firstChildLeft": 20
+            },
+            "heroAnimating": true,
+            "capabilities": {
+                "cards": ["wireguard", "names", "store", "doctor", "agents", "activity"],
+                "firstCardTop": 150,
+                "opacity": "1",
+                "clippedCards": 0,
+                "emptyCards": 0,
+                "animating": true
+            },
+            "themeLight": "light rgb(246, 245, 241) light",
+            "themeDark": "dark rgb(5, 5, 6) dark",
+            "navigation": {
+                "story": "#story top 64",
+                "build": "#build top 64",
+                "install": "#install top 174"
+            },
+            "copyPrompt": {
+                "label": false,
+                "clipboardStart": "Go to http://127.0.0.1:PORT."
+            },
+            "layoutAfter": {
+                "scrollWidth": 390,
+                "innerWidth": 390,
+                "height": 12458,
+                "headings": 28,
+                "sections": 8,
+                "svgs": 42,
+                "brokenImages": 0
+            },
+            "docs": {
+                "status": 200,
+                "title": "Synthetic quickstart",
+                "overflow": false,
+                "oldLink": "301 -> /docs/quickstart"
+            },
+            "getStarted": {
+                "status": 200,
+                "type": "text/markdown; charset=utf-8",
+                "bytes": 3100,
+                "firstLine": "# Get started with Orbit"
+            }
+        },
+        "problems": [],
+        "chromium": "159.0.8154.6",
+        "responses": 20
+    },
+    {
+        "build": "updated",
+        "viewport": "390x844",
+        "steps": {
+            "home": {
+                "status": 200,
+                "serverRenderedPlanets": 8,
+                "hydrated": true,
+                "layout": {
+                    "scrollWidth": 390,
+                    "innerWidth": 390,
+                    "height": 12458,
+                    "headings": 28,
+                    "sections": 8,
+                    "svgs": 42,
+                    "brokenImages": 0
+                }
+            },
+            "heroCta": {
+                "justifyContent": "flow-start",
+                "box": [20, 475, 350, 46],
+                "firstChildLeft": 20
+            },
+            "heroAnimating": true,
+            "capabilities": {
+                "cards": ["wireguard", "names", "store", "doctor", "agents", "activity"],
+                "firstCardTop": 150,
+                "opacity": "1",
+                "clippedCards": 0,
+                "emptyCards": 0,
+                "animating": true
+            },
+            "themeLight": "light rgb(246, 245, 241) light",
+            "themeDark": "dark rgb(5, 5, 6) dark",
+            "navigation": {
+                "story": "#story top 64",
+                "build": "#build top 64",
+                "install": "#install top 174"
+            },
+            "copyPrompt": {
+                "label": false,
+                "clipboardStart": "Go to http://127.0.0.1:PORT."
+            },
+            "layoutAfter": {
+                "scrollWidth": 390,
+                "innerWidth": 390,
+                "height": 12458,
+                "headings": 28,
+                "sections": 8,
+                "svgs": 42,
+                "brokenImages": 0
+            },
+            "docs": {
+                "status": 200,
+                "title": "Synthetic quickstart",
+                "overflow": false,
+                "oldLink": "301 -> /docs/quickstart"
+            },
+            "getStarted": {
+                "status": 200,
+                "type": "text/markdown; charset=utf-8",
+                "bytes": 3100,
+                "firstLine": "# Get started with Orbit"
+            }
+        },
+        "problems": [],
+        "chromium": "159.0.8154.6",
+        "responses": 20
+    }
+]
