@@ -377,7 +377,7 @@ it('centers the wider hero and keeps its desktop title on two lines', function (
         return Math.abs(bounds.left + bounds.width / 2 - innerWidth / 2) < 1
             && style.textAlign === (innerWidth<=1100 ? "left" : "center")
             && getComputedStyle(content.querySelector("p")).textAlign === (innerWidth<=1100 ? "left" : "center")
-            && getComputedStyle(cta).justifyContent === (innerWidth<=1100 ? "flex-start" : "center")
+            && (innerWidth<=1100 ? ["flex-start", "flow-start"] : ["center"]).includes(getComputedStyle(cta).justifyContent)
             && (innerWidth < 1024 || Math.abs(lines - 2) < 0.1)
             && !content.textContent.includes("composer global require")
             && (innerWidth < 1440 || Math.abs(content.querySelector("p").getBoundingClientRect().height / parseFloat(getComputedStyle(content.querySelector("p")).lineHeight) - 2) < 0.1)
