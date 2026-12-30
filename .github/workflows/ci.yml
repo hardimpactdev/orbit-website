@@ -64,5 +64,8 @@ jobs:
           tests/Feature/OrbitGuideTest.php
           tests/Feature/ContentSecurityPolicyTest.php
 
+      - name: Install Chromium for the hydration test
+        run: ./node_modules/.bin/playwright install --with-deps chromium
+
       - name: Test hydration
         run: bun run test:hydration
